@@ -1,5 +1,7 @@
 # Perfiles de carrera y detección de anomalías — Big Data Derby
 
+> **English:** Unsupervised post-race model for the Big Data Derby pipeline on Databricks: race-style clustering from GPS speed curves (Spark MLlib KMeans, k = 3, silhouette 0.557) and anomaly detection that separates tracking failures from possible incidents, tracked with MLflow.
+
 Segundo modelo de machine learning para el pipeline **Big Data Derby** (carreras de caballos de la NYRA en Aqueduct, Belmont y Saratoga, 2019), construido en **Databricks + Unity Catalog**. Es un modelo **no supervisado y post-carrera**: agrupa cada caballo-carrera según **cómo corrió** (la forma de su curva de velocidad GPS) y marca las carreras **atípicas** (posibles incidentes o fallas del tracking).
 
 > Curso de Big Data — Maestría en Ciencia de Datos, Universidad Pontificia Bolivariana.
