@@ -23,6 +23,8 @@ Segundo modelo de machine learning para el pipeline **Big Data Derby** (carreras
 | Anomalías marcadas (top 2 % de distancia al centroide) | 299 caballo-carreras |
 | De las 5 anomalías más fuertes | 3 son fallas del tracking y 2 son posibles incidentes |
 
+<p align="center"><img src="img/estilos_top3.png" alt="Porcentaje de caballo-carreras en el top 3 por estilo: cerrador 46,6 %, ritmo parejo 43,8 %, puntero que se apaga 25,7 %; promedio 40,3 %" width="520"></p>
+
 ---
 
 ## El problema
